@@ -1,0 +1,31 @@
+{
+  "last_order": "ORD-1002",
+  "last_action": "return",
+  "phase": "REJECTED",
+  "orders": {
+    "ORD-1001": {
+      "action": "return",
+      "latest_status": "DONE",
+      "answer": "Return RET-5001 created.",
+      "approved": true
+    },
+    "ORD-1002": {
+      "action": "return",
+      "latest_status": "REJECTED",
+      "answer": "The tool result was invalid.",
+      "approved": true
+    },
+    "ORD-1003": {
+      "action": "status",
+      "latest_status": "REJECTED",
+      "answer": "Unknown order: ORD-1003",
+      "approved": false
+    },
+    "ORD-1004": {
+      "action": "return",
+      "latest_status": "REJECTED",
+      "answer": "Unknown order: ORD-1004",
+      "approved": true
+    }
+  }
+}
